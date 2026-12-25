@@ -1,10 +1,4 @@
 /*!
-  * shared v11.4.8
-  * (c) 2026 kazuya kawaguchi
-  * Released under the MIT License.
-  */
-
-/*!
  * Name: vue-upload-component
  * Component URI: https://github.com/lian-yue/vue-upload-component#readme
  * Version: 3.2.2
@@ -14,31 +8,37 @@
  */
 
 /*!
+* shared v11.6.0
+* (c) 2026 kazuya kawaguchi
+* Released under the MIT License.
+*/
+
+/*!
 * vue-router v5.2.0
 * (c) 2026 Eduardo San Martin Morote
 * @license MIT
 */
 
 /**
-* @vue/reactivity v3.5.41
+* @vue/reactivity v3.5.44
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
 
 /**
-* @vue/runtime-core v3.5.41
+* @vue/runtime-core v3.5.44
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
 
 /**
-* @vue/runtime-dom v3.5.41
+* @vue/runtime-dom v3.5.44
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
 
 /**
-* @vue/shared v3.5.41
+* @vue/shared v3.5.44
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
